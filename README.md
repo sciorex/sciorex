@@ -9,6 +9,7 @@
   AI Agent Orchestration for Development & Research
 </p>
 
+<!-- Badges use GitHub API for stats -->
 <p align="center">
   <a href="https://github.com/sciorex/sciorex/releases/latest"><img src="https://img.shields.io/github/v/release/sciorex/sciorex?style=flat-square&label=version" alt="Version"></a>
   <a href="https://github.com/sciorex/sciorex/releases"><img src="https://img.shields.io/github/downloads/sciorex/sciorex/total?style=flat-square" alt="Downloads"></a>
@@ -78,14 +79,14 @@ Sciorex is your **AI-powered companion** that works alongside your favorite IDE.
 
 ## Download
 
-Download the latest version from the [Releases page](https://github.com/sciorex/sciorex/releases/latest)
+Download the latest version from the [Download page](https://sciorex.com/#download) or the [GitHub Releases](https://github.com/sciorex/sciorex/releases/latest).
 
 | Platform | Download |
 |----------|----------|
-| Windows | [Installer (.exe)](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex-Setup.exe) / [Portable (.exe)](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex-Portable.exe) |
-| macOS (Apple Silicon) | [Download (.dmg)](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex-arm64.dmg) |
-| macOS (Intel) | [Download (.dmg)](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex-x64.dmg) |
-| Linux | [AppImage](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex.AppImage) / [.deb](https://github.com/sciorex/sciorex/releases/latest/download/Sciorex.deb) |
+| Windows | [Installer (.exe)](https://updates.sciorex.com/releases/latest/Sciorex-win-x64.exe) / [Portable (.exe)](https://updates.sciorex.com/releases/latest/Sciorex-portable.exe) |
+| macOS (Apple Silicon) | [Download (.dmg)](https://updates.sciorex.com/releases/latest/Sciorex-mac-arm64.dmg) |
+| macOS (Intel) | [Download (.dmg)](https://updates.sciorex.com/releases/latest/Sciorex-mac-x64.dmg) |
+| Linux | [AppImage](https://updates.sciorex.com/releases/latest/Sciorex-linux-x86_64.AppImage) / [.deb](https://updates.sciorex.com/releases/latest/Sciorex-linux-amd64.deb) |
 
 ## Requirements
 
